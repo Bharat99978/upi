@@ -1,0 +1,7 @@
+{
+  "name": "SwiftPay UPI",
+  "description": "A fast, secure UPI-like payment application with QR scanning, real-time transfers, and transaction history using Firebase.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
